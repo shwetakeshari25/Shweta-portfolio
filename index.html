@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shweta Keshari — AI/ML &amp; Software Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Shweta Keshari — Computer Science (AI & ML) undergraduate, Software Engineer Intern, and Full-Stack & Python/Java Developer." />
+
+  <!-- Editorial Typography Reference: Playfair Display + Outfit + Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,600;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    document.documentElement.classList.add('js-enabled');
+  </script>
+</head>
+<body>
+  <!-- Subtle Editorial Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">SK<span>.</span></div>
+      <div class="preloader-bar"><span class="preloader-fill"></span></div>
+      <div class="preloader-caption">CRAFTING PORTFOLIO · SHWETA KESHARI</div>
+    </div>
+  </div>
+
+  <!-- Custom Desktop Cursor (fine pointer only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shweta Keshari Home">
+        <span class="brand-serif">SK<span class="brand-dot">.</span></span>
+        <span class="brand-sub">Shweta Keshari</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Internship</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certificates</a>
+        <a href="assets/Shweta_Keshari_Resume.pdf" download="Shweta_Keshari_Resume.pdf" class="nav-link nav-cv">View CV &darr;</a>
+        <a href="#contact" class="nav-link nav-cta">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO & ABOUT SECTION -->
+    <section class="section hero-about" id="about">
+      <div class="hero-watermark" aria-hidden="true">DEVELOPER</div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow-row reveal" data-delay="0">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="mono-tag">Computer Science &amp; AI/ML Undergraduate · Bhopal, MP</span>
+            </div>
+
+            <h1 class="hero-title reveal" data-delay="80">
+              Shweta <span class="serif-italic">Keshari</span>
+            </h1>
+
+            <p class="hero-subtitle reveal" data-delay="150">
+              Building thoughtful software applications, secure fintech workflows, and AI-powered productivity tools with clean frontend craft, <strong>Python</strong>, and <strong>Java with DSA</strong>.
+            </p>
+
+            <div class="about-card reveal" data-delay="220">
+              <div class="about-card-head">
+                <span class="mono-tag">01 / THE IDENTITY &amp; PROFILE</span>
+                <span class="mono-tag">CGPA 7.68</span>
+              </div>
+              <p class="about-text">
+                I am Shweta Keshari, a dedicated Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning, with a CGPA of <strong>7.68</strong>. Completed a Software Engineer Internship with hands-on experience in software development and building user-friendly applications. Skilled in Frontend Development and proficient in <strong>Python</strong>, and <strong>Java with DSA</strong>. Strong in problem-solving, communication, and adaptability, with a keen interest in developing innovative software solutions.
+              </p>
+            </div>
+
+            <div class="hero-actions reveal" data-delay="290">
+              <a href="#projects" class="btn btn-primary">
+                Explore My Work
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <div class="cv-combo">
+                <button type="button" class="btn btn-secondary cv-preview-btn" id="openResumeModalBtn">
+                  Curriculum Vitae
+                </button>
+                <a href="assets/Shweta_Keshari_Resume.pdf" download="Shweta_Keshari_Resume.pdf" class="btn btn-secondary cv-download-icon" title="Download CV (PDF)" aria-label="Download CV as PDF">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                </a>
+              </div>
+
+              <a href="#contact" class="btn btn-ghost">Contact Me &rarr;</a>
+            </div>
+
+            <!-- Animated Counters -->
+            <div class="hero-counters reveal" data-delay="340">
+              <div class="counter-box">
+                <span class="counter-num" data-target="7.68" data-decimals="2">7.68</span>
+                <span class="counter-label">B.Tech CGPA</span>
+              </div>
+              <div class="counter-box">
+                <span class="counter-num" data-target="3" data-suffix="+">3+</span>
+                <span class="counter-label">Core Projects</span>
+              </div>
+              <div class="counter-box">
+                <span class="counter-num" data-target="8" data-suffix="+">8+</span>
+                <span class="counter-label">Certificates</span>
+              </div>
+            </div>
+
+            <div class="hero-social-strip reveal" data-delay="390">
+              <a href="https://www.linkedin.com/in/shweta-keshari-014432346" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                LinkedIn Connect
+              </a>
+              <a href="https://github.com/shwetakeshari25" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub Codebases
+              </a>
+              <a href="mailto:shwetakeshrwani92@gmail.com" class="social-pill">
+                shwetakeshrwani92@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Portrait Column with Editorial Orbital Rings & Floating Chips -->
+          <aside class="hero-photo-col reveal" data-delay="180">
+            <div class="portrait-stage">
+              <!-- Concentric Editorial Rings -->
+              <svg class="orbital-rings" viewBox="0 0 420 460" fill="none" aria-hidden="true">
+                <circle cx="210" cy="230" r="196" stroke="currentColor" stroke-width="1" stroke-dasharray="5 7" class="ring-outer" />
+                <circle cx="210" cy="230" r="168" stroke="currentColor" stroke-width="1" class="ring-inner" />
+              </svg>
+
+              <figure class="portrait-frame">
+                <div class="portrait-img-wrap">
+                  <img src="assets/shweta-keshari-photo.jpeg" alt="Portrait of Shweta Keshari" class="portrait-img" />
+                  <div class="portrait-overlay">
+                    <span class="mono-tag">BHOPAL · INDIA</span>
+                    <strong>Shweta Keshari</strong>
+                  </div>
+                </div>
+                <figcaption class="portrait-caption">
+                  <span>B.Tech CSE (AI &amp; ML)</span>
+                  <span class="mono-tag">2024 – 2028</span>
+                </figcaption>
+              </figure>
+
+              <!-- Floating Tactile Paper Badges -->
+              <div class="float-chip chip-top-left">
+                <span class="chip-dot"></span>
+                Python &amp; Java DSA
+              </div>
+              <div class="float-chip chip-bottom-right">
+                <span class="chip-dot chip-dot-warm"></span>
+                SWE Intern · Geeks of Gurukul
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="scroll-cue reveal" data-delay="420" aria-hidden="true">
+          <span class="scroll-line"></span>
+          <span class="mono-tag">Scroll to explore portfolio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / TECHNICAL ARCHITECTURE (SKILLS) -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-tag">02 / THE ARCHITECTURE</span>
+          <h2 class="section-heading">Technical <span class="serif-italic">Skills &amp; Stack</span></h2>
+          <p class="section-lead">Programming foundations, web engineering technologies, core computer science coursework, and personal strengths.</p>
+        </div>
+
+        <div class="skills-architecture">
+          <article class="skill-card reveal" data-delay="60">
+            <span class="skill-num mono-tag">01</span>
+            <h3 class="skill-card-title">Programming Languages</h3>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">Java with DSA</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="120">
+            <span class="skill-num mono-tag">02</span>
+            <h3 class="skill-card-title">Frontend Engineering</h3>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="180">
+            <span class="skill-num mono-tag">03</span>
+            <h3 class="skill-card-title">Backend &amp; Database</h3>
+            <div class="tag-list">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="240">
+            <span class="skill-num mono-tag">04</span>
+            <h3 class="skill-card-title">Developer Tools</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Postman</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="300">
+            <span class="skill-num mono-tag">05</span>
+            <h3 class="skill-card-title">Course Subjects</h3>
+            <div class="tag-list">
+              <span class="tag tag-muted">DSA</span>
+              <span class="tag tag-muted">OOPM</span>
+              <span class="tag tag-muted">Operating Systems</span>
+              <span class="tag tag-muted">DBMS</span>
+              <span class="tag tag-muted">Software Engineering</span>
+              <span class="tag tag-muted">Artificial Intelligence</span>
+              <span class="tag tag-muted">Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="360">
+            <span class="skill-num mono-tag">06</span>
+            <h3 class="skill-card-title">Leadership &amp; Soft Skills</h3>
+            <div class="tag-list">
+              <span class="tag tag-outline">Communication</span>
+              <span class="tag tag-outline">Teamwork</span>
+              <span class="tag tag-outline">Logical &amp; Critical Thinking</span>
+              <span class="tag tag-outline">Problem-Solver</span>
+              <span class="tag tag-outline">Adaptable</span>
+              <span class="tag tag-outline">Quick Learner</span>
+              <span class="tag tag-outline">Self-Motivated</span>
+              <span class="tag tag-outline">Leadership</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-tag">03 / EDUCATION</span>
+          <h2 class="section-heading">Academic <span class="serif-italic">Chronicle</span></h2>
+          <p class="section-lead">Undergraduate engineering in Artificial Intelligence &amp; Machine Learning alongside strong foundational academics.</p>
+        </div>
+
+        <div class="timeline-track">
+          <article class="timeline-entry reveal" data-delay="80">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">2024 – 2028</span>
+                <span class="badge-score">CGPA: 7.68</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="card-heading">IES College of Technology</h3>
+                <p class="card-subheading">B.Tech — Computer Science Engineering (Artificial Intelligence &amp; Machine Learning)</p>
+                <p class="card-desc">
+                  Building strong foundations in Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Software Engineering, Artificial Intelligence, and Machine Learning.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-entry reveal" data-delay="180">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">SCHOOLING</span>
+                <span class="badge-score">First Division</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="card-heading">Servadya Inter College</h3>
+                <div class="edu-split">
+                  <div class="edu-subitem">
+                    <strong>12th State Board</strong>
+                    <span>First Division</span>
+                  </div>
+                  <div class="edu-subitem">
+                    <strong>10th State Board</strong>
+                    <span>First Division</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / INTERNSHIP -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-tag">04 / THE CHRONICLES</span>
+          <h2 class="section-heading">Industry <span class="serif-italic">Internship</span></h2>
+          <p class="section-lead">Real-world software development experience building web applications and analytics tools.</p>
+        </div>
+
+        <article class="experience-card reveal" data-delay="100">
+          <div class="exp-top">
+            <div>
+              <span class="mono-tag exp-date">JUL 2026 – AUG 2026</span>
+              <h3 class="card-heading">Software Engineer Intern</h3>
+              <p class="card-subheading">Geeks of Gurukul</p>
+            </div>
+            <a href="https://drive.google.com/file/d/1uHNcD4AodYpWNSQdLebvw8LNqyYdBdn-/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="ext-link">
+              View Internship Certificate
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+
+          <ul class="detail-list star-list">
+            <li>Gained hands-on experience in software development through practical project-based work.</li>
+            <li>Developed web-based applications including <strong>LMS</strong>, <strong>Google Meet Analytics</strong>, and <strong>Social Media Analytics</strong> projects.</li>
+            <li>Worked on frontend development, data tracking, testing, debugging, and application deployment.</li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">LMS Platform</span>
+            <span class="tag">Google Meet Analytics</span>
+            <span class="tag">Social Media Analytics</span>
+            <span class="tag">Frontend &amp; Deployment</span>
+            <span class="tag">Testing &amp; Debugging</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 / FEATURED TECHNICAL PROJECTS (Editorial Showcase Rows) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-tag">05 / THE CREATIONS</span>
+          <h2 class="section-heading">Featured <span class="serif-italic">Technical Projects</span></h2>
+          <p class="section-lead">Full-stack, cybersecurity, and AI systems engineered with direct links to explore each project.</p>
+        </div>
+
+        <div class="projects-showcase">
+          <!-- Project 01 -->
+          <article class="project-row reveal" data-delay="60">
+            <div class="project-index-col">
+              <span class="project-big-num">01</span>
+            </div>
+
+            <div class="project-info-col">
+              <div class="project-meta-line">
+                <span class="project-domain">Fintech &amp; Cybersecurity</span>
+                <span class="mono-tag">MULTI-FACTOR AUTH</span>
+              </div>
+              <h3 class="project-title">Emergency Secure Payment App</h3>
+              <ul class="detail-list star-list">
+                <li>Built a secure digital payment system with multi-factor authentication (<strong>Face ID, Fingerprint, OTP, PIN</strong>).</li>
+                <li>Enabled emergency payments from alternate devices while maintaining user security.</li>
+                <li>Implemented auto-logout, fraud detection alerts, and secure transaction workflows.</li>
+                <li>Focused on cybersecurity, authentication, and fintech-based payment solutions.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag tag-muted">Face ID &amp; Biometrics</span>
+                <span class="tag tag-muted">OTP &amp; PIN</span>
+                <span class="tag tag-muted">Fraud Alerts</span>
+                <span class="tag tag-muted">Auto-Logout</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://secure-pay2.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Open Live Project &nearr;
+                </a>
+                <a href="https://github.com/shwetakeshari25" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual-col">
+              <div class="project-blueprint">
+                <div class="bp-head">
+                  <span class="mono-tag">SECURITY PIPELINE</span>
+                  <span class="bp-status">ACTIVE GUARD</span>
+                </div>
+                <div class="bp-flow">
+                  <div class="bp-step"><span>01</span> Alternate Device Request</div>
+                  <div class="bp-step"><span>02</span> Face ID + Fingerprint + OTP</div>
+                  <div class="bp-step"><span>03</span> Fraud Anomaly Check</div>
+                  <div class="bp-step"><span>04</span> Encrypted Payment + Auto-Logout</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-row reveal" data-delay="120">
+            <div class="project-index-col">
+              <span class="project-big-num">02</span>
+            </div>
+
+            <div class="project-info-col">
+              <div class="project-meta-line">
+                <span class="project-domain">AI &amp; NLP Automation</span>
+                <span class="mono-tag">INTELLIGENT AGENT</span>
+              </div>
+              <h3 class="project-title">AI Meeting Intelligent Agent</h3>
+              <ul class="detail-list star-list">
+                <li><strong>Technology:</strong> AI, NLP, Speech-to-Text, Real-time Translation, Analytics.</li>
+                <li><strong>Working:</strong> Automates meeting notes, summaries, reminders &amp; task assignments.</li>
+                <li><strong>Features &amp; Impact:</strong> Improved productivity, collaboration, and meeting management efficiency.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag tag-muted">Python / AI</span>
+                <span class="tag tag-muted">NLP</span>
+                <span class="tag tag-muted">Speech-to-Text</span>
+                <span class="tag tag-muted">Real-Time Translation</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://ai-meeting-intelligence-agent.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Open Live Project &nearr;
+                </a>
+                <a href="https://github.com/shwetakeshari25" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual-col">
+              <div class="project-blueprint">
+                <div class="bp-head">
+                  <span class="mono-tag">AGENT WORKFLOW</span>
+                  <span class="bp-status">REAL-TIME NLP</span>
+                </div>
+                <div class="bp-flow">
+                  <div class="bp-step"><span>01</span> Live Audio Capture &rarr; Speech-to-Text</div>
+                  <div class="bp-step"><span>02</span> Multi-Language Real-Time Translation</div>
+                  <div class="bp-step"><span>03</span> Action Item &amp; Reminder Extraction</div>
+                  <div class="bp-step"><span>04</span> Meeting Summary &amp; Analytics</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-row reveal" data-delay="180">
+            <div class="project-index-col">
+              <span class="project-big-num">03</span>
+            </div>
+
+            <div class="project-info-col">
+              <div class="project-meta-line">
+                <span class="project-domain">Frontend &amp; EdTech</span>
+                <span class="mono-tag">RESPONSIVE WEB APP</span>
+              </div>
+              <h3 class="project-title">Classroom to Career</h3>
+              <ul class="detail-list star-list">
+                <li>Developed a responsive career roadmap web app for student career planning.</li>
+                <li>Designed a clean, intuitive UI using <strong>HTML, CSS, and JavaScript</strong>.</li>
+                <li>Added roadmap, platform, and community features for structured skill development guidance.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag tag-muted">HTML5</span>
+                <span class="tag tag-muted">CSS3</span>
+                <span class="tag tag-muted">JavaScript</span>
+                <span class="tag tag-muted">Career Roadmaps</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://shwetakeshrwani92-max.github.io/career/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Open Live Project &nearr;
+                </a>
+                <a href="https://github.com/shwetakeshari25" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual-col">
+              <div class="project-blueprint">
+                <div class="bp-head">
+                  <span class="mono-tag">STUDENT PLATFORM</span>
+                  <span class="bp-status">RESPONSIVE UI</span>
+                </div>
+                <div class="bp-flow">
+                  <div class="bp-step"><span>01</span> Interactive Skill Roadmaps</div>
+                  <div class="bp-step"><span>02</span> Curated Learning Platforms</div>
+                  <div class="bp-step"><span>03</span> Peer &amp; Community Guidance</div>
+                  <div class="bp-step"><span>04</span> Mobile-First Clean Interface</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CERTIFICATIONS & HONOURS -->
+    <section class="section section-tinted" id="certifications">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index mono-tag">06 / THE CREDENTIALS</span>
+            <h2 class="section-heading">Certifications &amp; <span class="serif-italic">Honours</span></h2>
+            <p class="section-lead">Click any certificate to inspect it in full size or open its credential link.</p>
+          </div>
+
+          <div class="cert-filters" role="tablist" aria-label="Filter certificates">
+            <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+            <button class="filter-btn" type="button" data-filter="cloud-data">Cloud &amp; Data</button>
+            <button class="filter-btn" type="button" data-filter="ai-cs">AI &amp; CS</button>
+            <button class="filter-btn" type="button" data-filter="honours">Honours</button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certsGrid">
+          <!-- Cert 1 -->
+          <article class="cert-card reveal" data-category="cloud-data" data-delay="40">
+            <button type="button" class="cert-thumb-btn" data-cert-index="0" aria-label="View Netlink Fundamentals of BI and Analytics certificate">
+              <img src="assets/certificates/netlink-bi-analytics.jpg" alt="Netlink Fundamentals of BI and Analytics certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">NETLINK · LUMENORE AI</span>
+              <h3 class="cert-title">Netlink Fundamentals of BI and Analytics</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="0">View Full Image</button>
+                <a href="https://drive.google.com/file/d/12D-bEKPjeX6USSzn6mdwaiOKIob55dUs/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 2 -->
+          <article class="cert-card reveal" data-category="cloud-data" data-delay="90">
+            <button type="button" class="cert-thumb-btn" data-cert-index="1" aria-label="View NPTEL Certified in Cloud Computing certificate">
+              <img src="assets/certificates/nptel-cloud-computing.jpg" alt="NPTEL Certified in Cloud Computing certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">NPTEL · IIT KHARAGPUR</span>
+              <h3 class="cert-title">NPTEL Certified in Cloud Computing</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="1">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1NWOWSQtYs9T78FPlS7dlWuWZV__iTRDl/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 3 -->
+          <article class="cert-card reveal" data-category="cloud-data" data-delay="140">
+            <button type="button" class="cert-thumb-btn" data-cert-index="2" aria-label="View NPTEL Certified in Big Data certificate">
+              <img src="assets/certificates/nptel-big-data.jpg" alt="NPTEL Certified in Big Data certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">NPTEL · IIT KANPUR</span>
+              <h3 class="cert-title">NPTEL Certified in Big Data</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="2">View Full Image</button>
+                <a href="https://drive.google.com/file/d/11fniIyQIi0cvKVbTEQ5mNN8EYOfo_pzj/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 4 -->
+          <article class="cert-card reveal" data-category="ai-cs" data-delay="190">
+            <button type="button" class="cert-thumb-btn" data-cert-index="3" aria-label="View Advance Diploma in Computer Applications certificate">
+              <img src="assets/certificates/adca-diploma.jpg" alt="Advance Diploma in Computer Applications certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">DIPLOMA · ADCA (EXCELLENT)</span>
+              <h3 class="cert-title">Advance Diploma in Computer Applications</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="3">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1DI4fvm1fdGXecuc77u13LX6yaCneiDF1/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 5 -->
+          <article class="cert-card reveal" data-category="ai-cs" data-delay="40">
+            <button type="button" class="cert-thumb-btn" data-cert-index="4" aria-label="View IBM Exploring Artificial Intelligence certificate">
+              <img src="assets/certificates/ibm-exploring-ai.jpg" alt="IBM Exploring Artificial Intelligence certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">IBM SKILLSBUILD · AI</span>
+              <h3 class="cert-title">IBM Exploring Artificial Intelligence</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="4">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1OhVlOZZaeCCjoSksX_6j4gQnG9kuCQE5/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 6 -->
+          <article class="cert-card reveal" data-category="ai-cs" data-delay="90">
+            <button type="button" class="cert-thumb-btn" data-cert-index="5" aria-label="View Virtual Workshops AI and ML certificate">
+              <img src="assets/certificates/virtual-workshops-aiml.jpg" alt="Virtual Workshops AI and ML certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">KITECH · WORKSHOPS (AI &amp; ML)</span>
+              <h3 class="cert-title">Virtual Workshops (AI &amp; ML)</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="5">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1Fvg3Tr5U_bous8yhXqFkdB0tgWihf6_5/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 7 -->
+          <article class="cert-card reveal" data-category="honours" data-delay="140">
+            <button type="button" class="cert-thumb-btn" data-cert-index="6" aria-label="View Essay Writing Participation certificate">
+              <img src="assets/certificates/essay-writing-participation.jpg" alt="Essay Writing Participation certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">ISTD BHOPAL · HONOUR</span>
+              <h3 class="cert-title">Essay Writing Participation</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="6">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1tqdfQujgaEqj0MXmp7RtSNUhtMKg30Iq/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 8 -->
+          <article class="cert-card reveal" data-category="honours" data-delay="190">
+            <button type="button" class="cert-thumb-btn" data-cert-index="7" aria-label="View Coding Competitions certificate">
+              <img src="assets/certificates/coding-competitions.jpg" alt="Coding Competitions certificate" loading="lazy" />
+              <span class="cert-hover-overlay"><span>Inspect Certificate</span></span>
+            </button>
+            <div class="cert-body">
+              <span class="mono-tag">IES UNIVERSITY · INFORIA 2K25</span>
+              <h3 class="cert-title">Coding Competitions</h3>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-link" data-cert-index="7">View Full Image</button>
+                <a href="https://drive.google.com/file/d/1gBjLREU2ibkojIgTUZaD0lcW69fKR0Ee/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="cert-ext-link">Drive Link &nearr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / ENGINEERING PROTOCOL -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-tag">07 / THE PROTOCOL</span>
+          <h2 class="section-heading">How I <span class="serif-italic">Build Solutions</span></h2>
+          <p class="section-lead">From problem discovery to tested deployment—a disciplined engineering approach.</p>
+        </div>
+
+        <div class="protocol-grid">
+          <article class="protocol-step reveal" data-delay="60">
+            <div class="step-pill">01</div>
+            <h3>Problem Framing</h3>
+            <p>Break down user pain points, edge cases, and security constraints before writing a line of code.</p>
+          </article>
+          <article class="protocol-step reveal" data-delay="140">
+            <div class="step-pill">02</div>
+            <h3>Clean Architecture</h3>
+            <p>Structure modular data flows, intuitive frontend interfaces, and solid Python/Java logic with DSA rigor.</p>
+          </article>
+          <article class="protocol-step reveal" data-delay="220">
+            <div class="step-pill">03</div>
+            <h3>Build &amp; Integrate</h3>
+            <p>Connect responsive UIs with backend APIs, MySQL storage, analytics tracking, and AI/NLP pipelines.</p>
+          </article>
+          <article class="protocol-step reveal" data-delay="300">
+            <div class="step-pill">04</div>
+            <h3>Test &amp; Ship</h3>
+            <p>Debug thoroughly with Postman and browser tooling, refine usability, and deploy reliable software.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / CONTACT ME SECTION -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal" data-delay="60">
+            <span class="section-index mono-tag">08 / THE CONNECTION</span>
+            <h2 class="section-heading">Let&rsquo;s <span class="serif-italic">Connect</span></h2>
+            <p class="section-lead">
+              Have a software engineering opportunity, collaboration idea, or question? Send a query straight to my email or connect on LinkedIn and GitHub.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="contact-label mono-tag">EMAIL NODE</span>
+                <div class="contact-value-row">
+                  <a href="mailto:shwetakeshrwani92@gmail.com" class="contact-value">shwetakeshrwani92@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="shwetakeshrwani92@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label mono-tag">PHONE NODE</span>
+                <a href="tel:+919005607125" class="contact-value">+91 9005607125</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label mono-tag">LOCATION</span>
+                <span class="contact-value">Bhopal, Madhya Pradesh, India</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/shweta-keshari-014432346" target="_blank" rel="noopener noreferrer" class="social-card">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>shweta-keshari-014432346</span>
+                </div>
+                <span class="arrow">&nearr;</span>
+              </a>
+
+              <a href="https://github.com/shwetakeshari25" target="_blank" rel="noopener noreferrer" class="social-card">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/shwetakeshari25</span>
+                </div>
+                <span class="arrow">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal" data-delay="180">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-head">
+                <h3 class="card-heading">Send a <span class="serif-italic">Query</span></h3>
+                <p>Delivered directly to <strong>shwetakeshrwani92@gmail.com</strong>.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="senderName">Your Name <span aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <input type="text" id="senderName" name="name" placeholder="e.g. Ananya Verma" required />
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="senderEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <div class="input-wrap">
+                    <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+                    <span class="focus-line"></span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="senderPhone">Contact Number <span aria-hidden="true">*</span></label>
+                  <div class="input-wrap">
+                    <input type="tel" id="senderPhone" name="phone" placeholder="+91 98765 43210" required />
+                    <span class="focus-line"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="senderQuery">Your Query / Message <span aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <textarea id="senderQuery" name="message" rows="5" placeholder="Write your message, opportunity details, or question here..." required></textarea>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" />
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                  Transmit Message
+                </button>
+                <button type="button" class="btn btn-secondary btn-full" id="mailtoFallbackBtn">
+                  Open in Mail App
+                </button>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-serif footer-brand">SK<span>.</span></div>
+          <p class="footer-tagline">Thoughtful software engineering driven by AI/ML foundations and clean frontend craft.</p>
+        </div>
+
+        <div class="footer-hobbies">
+          <span class="hobby-pill">Arts &amp; Craft</span>
+          <span class="hobby-pill">Learning New Things</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="yearNow"></span> <strong>Shweta Keshari</strong>. Built with semantic HTML5, CSS3 &amp; JavaScript.</p>
+        <a href="#top" class="back-to-top mono-tag">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="certModal"></div>
+    <div class="modal-dialog modal-cert">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" id="certModalIssuer">CERTIFICATE</span>
+          <h3 id="certModalTitle">Certificate Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="certModal" aria-label="Close certificate viewer">&times;</button>
+      </div>
+      <div class="modal-body cert-modal-body">
+        <img id="certModalImg" src="" alt="Full certificate view" />
+      </div>
+      <div class="modal-footer">
+        <div class="modal-nav">
+          <button type="button" class="btn btn-secondary" id="prevCertBtn">&larr; Previous</button>
+          <button type="button" class="btn btn-secondary" id="nextCertBtn">Next &rarr;</button>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer" id="certModalLink" class="btn btn-primary">Open Credential Link &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="resumeModal"></div>
+    <div class="modal-dialog modal-resume">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag">CURRICULUM VITAE · 2024–2028</span>
+          <h3 id="resumeModalTitle">Shweta Keshari — Resume</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="resumeModal" aria-label="Close resume viewer">&times;</button>
+      </div>
+      <div class="modal-body resume-modal-body">
+        <img src="assets/Shweta_Keshari_Resume_2024-2028.png" alt="Shweta Keshari Resume 2024-2028" />
+      </div>
+      <div class="modal-footer">
+        <a href="assets/Shweta_Keshari_Resume_2024-2028.png" download="Shweta_Keshari_Resume.png" class="btn btn-secondary">Download PNG</a>
+        <a href="assets/Shweta_Keshari_Resume.pdf" download="Shweta_Keshari_Resume.pdf" class="btn btn-primary">Download PDF Resume</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
