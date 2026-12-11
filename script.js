@@ -12,49 +12,49 @@
     {
       issuer: 'NETLINK · LUMENORE AI',
       title: 'Netlink Fundamentals of BI and Analytics',
-      image: 'assets/certificates/netlink-bi-analytics.jpg',
+      image: 'bi%20and%20anayltics.jpg',
       link: 'https://drive.google.com/file/d/12D-bEKPjeX6USSzn6mdwaiOKIob55dUs/view?usp=drivesdk',
     },
     {
       issuer: 'NPTEL · IIT KHARAGPUR',
       title: 'NPTEL Certified in Cloud Computing',
-      image: 'assets/certificates/nptel-cloud-computing.jpg',
+      image: 'cloud%20computing.jpg',
       link: 'https://drive.google.com/file/d/1NWOWSQtYs9T78FPlS7dlWuWZV__iTRDl/view?usp=drivesdk',
     },
     {
       issuer: 'NPTEL · IIT KANPUR',
       title: 'NPTEL Certified in Big Data',
-      image: 'assets/certificates/nptel-big-data.jpg',
+      image: 'big%20data%20computing.jpg',
       link: 'https://drive.google.com/file/d/11fniIyQIi0cvKVbTEQ5mNN8EYOfo_pzj/view?usp=drivesdk',
     },
     {
       issuer: 'DIPLOMA · ADCA (EXCELLENT)',
       title: 'Advance Diploma in Computer Applications',
-      image: 'assets/certificates/adca-diploma.jpg',
+      image: 'ADCA.jpg',
       link: 'https://drive.google.com/file/d/1DI4fvm1fdGXecuc77u13LX6yaCneiDF1/view?usp=drivesdk',
     },
     {
       issuer: 'IBM SKILLSBUILD · AI',
       title: 'IBM Exploring Artificial Intelligence',
-      image: 'assets/certificates/ibm-exploring-ai.jpg',
+      image: 'exploring%20AI.jpg',
       link: 'https://drive.google.com/file/d/1OhVlOZZaeCCjoSksX_6j4gQnG9kuCQE5/view?usp=drivesdk',
     },
     {
       issuer: 'KITECH · WORKSHOPS (AI & ML)',
       title: 'Virtual Workshops (AI & ML)',
-      image: 'assets/certificates/virtual-workshops-aiml.jpg',
+      image: 'kitech%20workshop.jpg',
       link: 'https://drive.google.com/file/d/1Fvg3Tr5U_bous8yhXqFkdB0tgWihf6_5/view?usp=drivesdk',
     },
     {
       issuer: 'ISTD BHOPAL · HONOUR',
       title: 'Essay Writing Participation',
-      image: 'assets/certificates/essay-writing-participation.jpg',
+      image: 'essay%20writing.jpg',
       link: 'https://drive.google.com/file/d/1tqdfQujgaEqj0MXmp7RtSNUhtMKg30Iq/view?usp=drivesdk',
     },
     {
       issuer: 'IES UNIVERSITY · INFORIA 2K25',
       title: 'Coding Competitions',
-      image: 'assets/certificates/coding-competitions.jpg',
+      image: 'coding.jpg',
       link: 'https://drive.google.com/file/d/1gBjLREU2ibkojIgTUZaD0lcW69fKR0Ee/view?usp=drivesdk',
     },
   ];
@@ -232,28 +232,47 @@
     }
   });
 
+  function revealElement(el) {
+    if (el.classList.contains('is-visible')) return;
+    el.classList.add('is-visible');
+    if (el.classList.contains('hero-counters')) {
+      runCounters();
+    }
+  }
+
+  function revealVisibleInViewport() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    revealEls.forEach((el) => {
+      if (el.classList.contains('is-visible')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= vh - 12 && rect.bottom >= 0) {
+        revealElement(el);
+      }
+    });
+  }
+
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            if (entry.target.classList.contains('hero-counters')) {
-              runCounters();
-            }
+            revealElement(entry.target);
             obs.unobserve(entry.target);
           }
         });
       },
       {
-        threshold: 0.12,
-        rootMargin: '0px 0px -36px 0px',
+        threshold: 0.02,
+        rootMargin: '0px 0px -10px 0px',
       }
     );
 
     revealEls.forEach((el) => observer.observe(el));
+    revealVisibleInViewport();
+    window.addEventListener('scroll', revealVisibleInViewport, { passive: true });
+    window.addEventListener('resize', revealVisibleInViewport, { passive: true });
   } else {
-    revealEls.forEach((el) => el.classList.add('is-visible'));
+    revealEls.forEach((el) => revealElement(el));
     runCounters();
   }
 
@@ -293,6 +312,8 @@
 
   const resumeModal = document.getElementById('resumeModal');
   const openResumeModalBtn = document.getElementById('openResumeModalBtn');
+  const internshipModal = document.getElementById('internshipModal');
+  const openInternshipModalBtn = document.getElementById('openInternshipModalBtn');
 
   let activeCertIndex = 0;
 
@@ -317,7 +338,7 @@
   function closeModal(modalEl) {
     if (!modalEl) return;
     modalEl.hidden = true;
-    if (certModal?.hidden && resumeModal?.hidden) {
+    if (certModal?.hidden && resumeModal?.hidden && (!internshipModal || internshipModal.hidden)) {
       document.body.style.overflow = '';
     }
   }
@@ -334,6 +355,7 @@
   nextCertBtn?.addEventListener('click', () => renderCertModal(activeCertIndex + 1));
 
   openResumeModalBtn?.addEventListener('click', () => openModal(resumeModal));
+  openInternshipModalBtn?.addEventListener('click', () => openModal(internshipModal));
 
   document.querySelectorAll('[data-close-modal]').forEach((el) => {
     el.addEventListener('click', () => {
@@ -346,6 +368,7 @@
     if (e.key === 'Escape') {
       closeModal(certModal);
       closeModal(resumeModal);
+      closeModal(internshipModal);
     } else if (!certModal?.hidden && e.key === 'ArrowLeft') {
       renderCertModal(activeCertIndex - 1);
     } else if (!certModal?.hidden && e.key === 'ArrowRight') {

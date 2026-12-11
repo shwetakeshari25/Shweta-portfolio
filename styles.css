@@ -1124,6 +1124,12 @@ textarea {
   font-weight: 700;
 }
 
+.exp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .ext-link {
   display: inline-flex;
   align-items: center;
